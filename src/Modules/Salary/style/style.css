@@ -1,0 +1,31 @@
+disabled buttons
+.rdt_Pagination button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.rdt_Pagination svg{
+  stroke: white;
+}
+
+/* 1. Force the individual table cell components to have a transparent background */
+.rdt_TableCell {
+  background-color: transparent !important;
+}
+
+/* 2. Remove any rogue background colors on inner elements inside the cells */
+.rdt_TableCell > div {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* 3. Ensure the parent row handles the background seamlessly, even when expanded */
+.rdt_TableRow {
+  background-color: #0f172a !important; /* Your slate-900 background */
+  display: flex;
+  align-items: stretch; /* Forces all cells to scale gracefully together */
+}
+
+.rdt_TableRow:hover{
+  background-color: #1e293b !important; /* slate-800 - darker on hover */
+}
