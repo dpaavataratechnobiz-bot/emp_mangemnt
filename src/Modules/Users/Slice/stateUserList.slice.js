@@ -9,7 +9,7 @@ export const showPasswordUserListSlice = createSlice({
   initialState: initialState,
   reducers: {
     setShowPasswordUser(state, action) {
-      state.showPasswordUser = action.payload;
+      state.showPassword = action.payload;
     },
   },
 });
